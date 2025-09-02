@@ -1,0 +1,234 @@
+html, body
+{
+	background-image:url('images/background.jpg');
+	background-repeat:no-repeat;
+	background-color:#000000;
+	background-position:center top;
+	padding: 0px;
+	margin: 0px;
+	font-family: arial, sans-serif;
+	font-size: 1em;
+}
+
+div.page
+{
+	margin: auto;
+	min-height: 100%;
+}
+
+div.navigation
+{
+	background-image:url('images/navigationbar.png');
+	background-position:center bottom;
+	background-repeat:repeat-x;
+	text-align:center;
+}
+
+div.navigation ul
+{
+	width: 853px;
+	text-align: right;
+	padding:4px 0px 4px 0px;
+	margin: auto;
+	list-style: none;
+}
+
+div.navigation p
+{
+	display: inline;
+}
+
+div.navigation li
+{
+	display: inline;
+	padding: 5px 15px 5px 30px;
+	margin:0px;
+}
+
+ul.statlist 
+{
+	padding:6px 0px 2px 0px;
+	margin: auto;
+	list-style: none;
+}
+
+ul.statlist li
+{
+	display: inline;
+	padding: 5px 30px 5px 0px;
+	margin:0px;
+}
+
+div.navigation a
+{
+	color:#ffffff;
+	text-decoration:none;
+	font-size:0.8em;
+}
+
+
+ul.navigation a:hover
+{ 
+    color:#ffffff
+}
+
+div.contents
+{
+	padding: 20px 60px;
+	color:#aaaaaa;
+	min-height: 400px;
+	font-size: 1.125em;
+	width:853px;
+	margin:auto;
+}
+
+div.divider
+{
+	height: 1px;
+	background-color:#333333;
+	margin: 15px 0px 15px 0px;
+}
+
+div.contents a
+{
+	text-decoration:none;
+	color:#ffffff;
+}
+
+a img
+{
+	border:none;
+}
+
+div.contents h1
+{
+	font-size:1.6em;
+	padding: 10px 0px 5px 0px;
+	font-weight:bold;
+	color:#ffffff;
+}
+
+div.frontpageheader
+{
+	text-align:center;
+	font-size:1.6em;
+	padding: 20px 0px 0px 0px;
+	font-weight:bold;
+	color:#ffffff;
+}
+
+div.postDate
+{
+	margin-top:0px;
+	padding: 0px 0px 5px 0px;
+}
+
+strong
+{
+	color:#ffffff
+}
+
+div.contents h2
+{
+	font-size:1.4em;
+	padding: 20px 0px 5px 0px;
+	font-weight:bold;
+	color:#999999;
+}
+
+
+div.contents h1.postTitle
+{
+	padding-bottom: 0px;
+	margin-bottom: 0px;
+	color:#ffffff
+}
+
+div.vidbox {margin-top:27px;}
+
+div.clearer {clear: both;}
+
+div.thumbnailBox
+{
+	background-color:#0c0c0c;
+	padding:20px 20px 20px 20px;
+	margin-bottom:20px;
+	height: 100px;
+	font-size: 0.8em;
+}
+
+div.thumbnailBox ol
+{
+	list-style-position: inside;
+}
+
+div.thumbnail
+{
+	float:left;
+	margin-right: 20px;
+	margin-bottom: 20px;
+	width:100px;
+	height:100px;
+	background-color:#000000;
+}
+
+div.thumbnailBox p
+{
+	margin-top: 5px
+}
+
+div.prefooter
+{
+	height:60px;
+}
+div.footer
+{
+	padding: 30px 0px;
+	width: 853px;
+	margin: auto;
+}
+
+div.buynow
+{
+	padding: 30px 0px 30px 0px;
+	text-align:center;
+	background-image:url('images/buynowbackground.jpg');
+	background-repeat:no-repeat;
+	background-position:center;
+}
+
+div.bread
+{
+	margin-top:20px;
+}
+div.bread ul{
+	margin-left: 0;
+	padding-left: 0;
+	display: inline;
+	border: none;
+	} 
+
+div.bread li {
+	text-decoration: none;
+	margin-left: 2px;
+	margin-right: 0px;
+	padding-left: 0px;
+	padding-right:0px;
+	list-style: none;
+	display: inline;
+}
+
+div.bread li.current
+{
+	font-weight:bold;
+}
+	
+div.bread li.backlink{
+	background: transparent url(bread.png) no-repeat center right;
+	padding-right: 17px;
+}
+
+
+span.socialbuttons{
+	float:right
+}

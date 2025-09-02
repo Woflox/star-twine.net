@@ -1,0 +1,9 @@
+Star-Twine Changelog
+
+v1.0.2
+-Added support for Graphics Cards that don't allow 32-bit indices. No longer crashes on launch for these cards.
+
+v1.0.1
+-Keyboard controls are now configurable through the Options menu.
+The Options menu now has separate sections for Graphics, Audio and Controls.
+-Fixed a bug where the tutorial would mention the wrong colour when -playing in colour-blind mode.
